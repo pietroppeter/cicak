@@ -126,7 +126,7 @@ the cicak commit and the arguments.
 
 | Machine | For |
 | --- | --- |
-| Cloud session (Nim 2.4 at `/opt/nim-2.4.0`, `NIM_LIB` set) | developing the harness, first numbers |
+| Cloud session (Nim 2.4 at `/opt/nim-2.4.4`, `NIM_LIB` set) | developing the harness, first numbers |
 | GitHub Actions runner, run by hand | repeatable reference numbers (not part of CI) |
 | Hetzner VPS, the Disco server (2 vCPU, 4 GB) | "what playground visitors get", with `bench/docker/run.sh` at a quiet hour, lighter (3 repetitions, s0 to 40 cells); it shares the machine with the live site |
 | Mac (arm64) | not for now: hot reload doesn't work on arm64 (nim-lang/Nim#26581) |
@@ -199,7 +199,7 @@ mode, with the min-max band), and the time per cell stacked by phase, one panel 
 ```sh
 atlas install                      # nimib and nim-plotly, for the results page
 bench/deps.sh                      # arraymancer and its dependencies, for s2
-export NIM_LIB=/opt/nim-2.4.0/lib  # where the cloud environment's Nim keeps its lib
+export NIM_LIB=/opt/nim-2.4.4/lib  # where the cloud environment's Nim keeps its lib
 nim c -d:release -o:/tmp/benchbin bench/bench.nim
 /tmp/benchbin --scenarios:s0,s1,s2 --opts:debug,release --reps:5 --label:cloud
 /tmp/benchbin --scenarios:s3 --opts:debug,release,danger --reps:5 --label:cloud

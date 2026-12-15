@@ -368,7 +368,7 @@ ends its session.
 | `c+rerun` | `nim c` | the whole program is recompiled and run again: every cell's code runs again |
 | `ic+rerun` | `nim ic` (incremental) | the same, compiled incrementally |
 | `c+hcr` | `nim c --hotcodereloading:on` | a host process stays alive and hot reloads the new cell: only its code runs |
-| `ic+hcr` | `nim ic --hotcodereloading:on` | the same, compiled incrementally (fails on Nim 2.4) |
+| `ic+hcr` | `nim ic --hotcodereloading:on` | the same, compiled incrementally (works from Nim 2.4.4; failed to link on 2.4.0) |
 
 **Build modes**: debug (no flag), release (`-d:release`), danger (`-d:danger`).
 

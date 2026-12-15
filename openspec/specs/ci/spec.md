@@ -6,7 +6,7 @@ Continuous integration and publishing for the repository (`.github/workflows/ci.
 ## Requirements
 
 ### Requirement: Nim 2.4 from the release tarball, cached
-CI SHALL install Nim from the official linux_x64 tarball of `NIM_VERSION` (2.4.0), which
+CI SHALL install Nim from the official linux_x64 tarball of `NIM_VERSION` (2.4.4), which
 ships `nifler`, `nifmake` and atlas, verified by its sha256, and SHALL cache it by that
 sha256, so it is downloaded again only when the tarball changes. Nim is not built from
 source on CI.

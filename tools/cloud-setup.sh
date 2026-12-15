@@ -12,7 +12,7 @@
 # without them, the script falls back to building the version-2-4 branch.
 set -euo pipefail
 
-NIM_VERSION="${NIM_VERSION:-2.4.0}"
+NIM_VERSION="${NIM_VERSION:-2.4.4}"
 PREFIX="${NIM_PREFIX:-/opt/nim}"
 BIN_DIR=/usr/local/bin
 SUDO=""; [ "$(id -u)" -ne 0 ] && SUDO="sudo"
