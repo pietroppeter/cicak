@@ -20,6 +20,8 @@ OpenSpec change is archived. Format based on
   specs, backlog) above the posts; the README lists them too
 
 ### Changed
+- Nim 2.4.4 (CI, `tools/cloud-setup.sh`, the benchmark's Docker image): it makes hot
+  code reloading work with `nim ic` (nim-lang/Nim#26704); `experiments/hcr-ic` says so
 - The benchmark results page no longer carries the findings of the first run: they
   moved to the dev log post, and the page says it is a living document
 - The project is now called cicak: repository, nimble package, README and dev log

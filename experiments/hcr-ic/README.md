@@ -1,5 +1,14 @@
 # Hot code reloading with `nim ic`
 
+> **Fixed in Nim 2.4.4** (2026-12-15). Upstream
+> [nim-lang/Nim#26704](https://github.com/nim-lang/Nim/pull/26704) "fixes hot code
+> reloading with `nim ic`" addresses all three layers below. With the unpatched 2.4.4
+> tarball, `run.nim` builds with both `nim c` and `nim ic`, and the `hcr-cells`
+> experiment reloads its cells into a host built with `nim ic`. Per new cell, `nim ic`
+> took about 0.6 to 0.7 s after a 6.5 s cold build, against about 1 s for `nim c`
+> (cloud session). [`nifbackend-hcr.patch`](nifbackend-hcr.patch) is no longer needed.
+> The rest of this page is the 2.4.0 investigation, kept as history.
+
 Backlog item "HCR together with IC". Investigated 2026-11-01 with the Nim 2.4.0
 linux_x64 tarball (compiled 2026-10-28); the live
 [cicak-app](https://cicak.pietroppeter.xyz), built from the `version-2-4` branch,

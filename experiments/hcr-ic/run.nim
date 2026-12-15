@@ -1,5 +1,6 @@
 ## Build a hot code reloading host that imports one cell, with `nim c` and with
-## `nim ic`. `nim c` works; `nim ic` fails at the nifc link step (see README.md).
+## `nim ic`. Both work from Nim 2.4.4; on 2.4.0 `nim ic` fails at the nifc link
+## step (see README.md).
 ## Run with `nim r experiments/hcr-ic/run.nim [path/to/nim]`
 ## (needs Nim >= 2.4 built with nifler and nifmake).
 import std/[os, osproc, strutils, tempfiles]

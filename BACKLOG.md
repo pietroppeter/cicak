@@ -31,10 +31,9 @@ two), L (more).
   benchmark scenarios do this by hand). The engine should add both: an `export` for every
   module a cell imports, and `*` on its top-level declarations, so a user writes plain Nim.
   No cost in compile time: the compiler does the same work either way.
-- **HCR together with IC** (L, upstream). Tried 2026-11-01: `nim ic --hotCodeReloading:on`
-  fails to link on Nim 2.4; the IC backend does not support HCR (three layers, a
-  partial compiler patch and a repro in `experiments/hcr-ic/`). Next step, if it
-  matters: a nim-lang issue. Meanwhile HCR uses `nim c`, and re-run uses `nim ic`.
+- **HCR together with IC** (done upstream). `nim ic --hotCodeReloading:on` failed to
+  link on Nim 2.4.0 (see `experiments/hcr-ic/`) and works from Nim 2.4.4
+  (nim-lang/Nim#26704). cicak-app offers it; the benchmark measures it.
 - **Other C compilers** (S). The PoC used gcc only. Try zig cc, which nimlang ships.
 
 ## Service and front ends

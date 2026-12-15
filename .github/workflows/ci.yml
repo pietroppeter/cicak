@@ -54,7 +54,7 @@ concurrency:
   cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 env:
-  NIM_VERSION: 2.4.0
+  NIM_VERSION: 2.4.4
 
 jobs:
   # Nim 2.4 from the official linux_x64 tarball, the same as the cloud sessions
